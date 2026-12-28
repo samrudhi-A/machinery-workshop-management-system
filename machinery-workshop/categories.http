@@ -1,0 +1,8 @@
+### Add a machine category
+POST http://localhost:8080/api/categories
+Content-Type: application/json
+
+{
+  "categoryName": "Workshop Test Category",
+  "description": "Testing POST API functionality"
+}
