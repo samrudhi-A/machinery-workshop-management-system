@@ -272,3 +272,15 @@ This project is currently under active development. Additional modules, function
 
 GitHub: https://github.com/samrudhi-A
 
+---
+
+## Application Screenshots
+
+### Dashboard
+
+![Machinery Workshop Dashboard](screenshots/dashboard.png)
+
+### Machine Categories
+
+![Machine Categories](screenshots/categories.png)
+
